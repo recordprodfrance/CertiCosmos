@@ -1572,3 +1572,50 @@ blockquote {
 @media (max-width: 480px) {
     .book-promo-button { width: 100%; padding: 0.9rem 1rem; }
 }
+
+
+/* ===========================
+   CERTICOSMOS ENCYCLOPEDIA PAGE
+   =========================== */
+.book-promo-lead {
+    color: var(--color-text);
+    font-family: var(--font-subtitle);
+    font-size: 1.12rem;
+    font-weight: 700;
+}
+.book-promo-format {
+    margin-top: var(--spacing-sm);
+    color: var(--color-accent-silver);
+    font-size: 0.85rem;
+    letter-spacing: 0.03em;
+}
+.book-top-button { margin-top: var(--spacing-md); }
+.book-levels {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--spacing-sm);
+    margin: var(--spacing-lg) 0;
+    text-align: left;
+}
+.book-levels div {
+    padding: var(--spacing-md);
+    background: rgba(68, 156, 148, 0.1);
+    border-left: 3px solid var(--color-accent-turquoise);
+    border-radius: 8px;
+}
+.book-levels strong, .book-levels span, .book-volumes strong, .book-volumes span { display: block; }
+.book-levels strong { color: var(--color-accent-turquoise); margin-bottom: 0.35rem; }
+.book-levels span, .book-volumes span { color: var(--color-accent-silver); line-height: 1.6; }
+.book-volumes {
+    max-width: 760px;
+    margin: var(--spacing-lg) auto;
+    padding-left: 1.6rem;
+    text-align: left;
+}
+.book-volumes li { padding: 0.7rem 0.5rem; border-bottom: 1px solid rgba(68, 156, 148, 0.2); }
+.book-volumes strong { color: var(--color-accent-turquoise); margin-bottom: 0.2rem; }
+.book-author-line { margin-top: var(--spacing-lg); color: var(--color-accent-silver); }
+@media (max-width: 600px) {
+    .book-levels { grid-template-columns: 1fr; }
+    .book-volumes { padding-left: 1.25rem; }
+}
